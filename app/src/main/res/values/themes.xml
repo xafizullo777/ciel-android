@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.CIEL" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/ciel_bg</item>
+        <item name="android:statusBarColor">@color/ciel_bg</item>
+        <item name="android:navigationBarColor">@color/ciel_bg</item>
+        <item name="colorPrimary">@color/ciel_cyan</item>
+        <item name="colorSecondary">@color/ciel_gold</item>
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <color name="ciel_bg">#05070C</color>
+    <color name="ciel_surface">#0B121E</color>
+    <color name="ciel_surface_alt">#131E30</color>
+    <color name="ciel_cyan">#22D3EE</color>
+    <color name="ciel_cyan_dim">#113244</color>
+    <color name="ciel_gold">#F59E0B</color>
+    <color name="ciel_text">#E2E8F0</color>
+</resources>

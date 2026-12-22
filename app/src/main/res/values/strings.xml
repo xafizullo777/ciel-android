@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CIEL</string>
+    <string name="btn_orb">Сфера Сиэль</string>
+    <string name="btn_focus">Фокус-контроль</string>
+</resources>

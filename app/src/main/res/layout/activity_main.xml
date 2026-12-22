@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ciel_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/ciel_surface"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="6dp">
+
+        <Button
+            android:id="@+id/btnToggleOrb"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/ciel_cyan_dim"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="@string/btn_orb"
+            android:textAllCaps="false"
+            android:textColor="@color/ciel_cyan"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnUsageAccess"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/ciel_surface_alt"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="@string/btn_focus"
+            android:textAllCaps="false"
+            android:textColor="@color/ciel_gold"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnReload"
+            android:layout_width="42dp"
+            android:layout_height="36dp"
+            android:backgroundTint="@color/ciel_surface_alt"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:padding="0dp"
+            android:text="↻"
+            android:textColor="@color/ciel_text"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <WebView
+        android:id="@+id/cielWebView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/ciel_bg" />
+
+</LinearLayout>
